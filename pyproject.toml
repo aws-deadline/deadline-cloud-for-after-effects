@@ -30,7 +30,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "deadline >= 0.61.0,< 0.62",
+    "deadline >= 0.61.2,< 0.62",
 ]
 
 [project.urls]
